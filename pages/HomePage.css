@@ -1,0 +1,57 @@
+.hero-container {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #0f0c29, #302b63, #24243e);
+  color: #fff;
+  text-shadow: 1px 1px 2px rgba(0,0,0,0.3);
+  padding: 20px;
+}
+
+.glass-content {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 20px;
+  padding: 60px 40px;
+  backdrop-filter: blur(12px);
+  box-shadow: 0 8px 32px rgba(0,0,0,0.3);
+  max-width: 600px;
+  width: 100%;
+}
+
+.glass-content h1 {
+  font-size: 2.8rem;
+  color: #ffffff;
+}
+
+.glass-content p {
+  font-size: 1.25rem;
+  color: #dddddd;
+}
+
+.btn-primary {
+  background-color: #007bff;
+  border: none;
+  font-weight: 500;
+}
+
+.btn-outline-light {
+  border: 2px solid #ffffff;
+  color: #fff;
+  font-weight: 500;
+}
+
+.btn-outline-light:hover {
+  background-color: #fff;
+  color: #000;
+}
+
+@media (max-width: 576px) {
+  .glass-content {
+    padding: 40px 20px;
+  }
+
+  .glass-content h1 {
+    font-size: 2rem;
+  }
+}

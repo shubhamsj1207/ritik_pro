@@ -1,0 +1,52 @@
+.register-container {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #f9f9f9, #e8e8e8);
+  padding: 20px;
+}
+
+.register-card {
+  background: #ffffff;
+  border-radius: 18px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+  max-width: 450px;
+  width: 100%;
+}
+
+.brand-name {
+  color: #333;
+  font-weight: 600;
+  font-size: 1.8rem;
+}
+
+.small-text {
+  font-size: 13px;
+  color: #777;
+}
+
+.form-control, .form-select {
+  background-color: #fafafa;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  padding: 14px 15px;
+  font-size: 15px;
+}
+
+.form-control:focus, .form-select:focus {
+  border-color: #6c63ff;  /* Muted Indigo */
+  box-shadow: none;
+}
+
+.btn-decent {
+  background-color: #6c63ff;   /* Soft Indigo */
+  color: #fff;
+  border-radius: 50px;
+  font-weight: 600;
+  border: none;
+}
+
+.btn-decent:hover {
+  background-color: #5a54d1;
+}
