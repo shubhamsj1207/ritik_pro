@@ -27,6 +27,17 @@ const Registerform = () => {
     }
   }, [message, dispatch, navigate]);
 
+
+  useEffect(() => {
+    if (message === 'registration successful') {
+      const timer = setTimeout(() => {
+        dispatch(clearMessage());
+        navigate('/login');
+      }, 2000);
+      return () => clearTimeout(timer);
+    }
+  }, [message, dispatch, navigate]);
+
   useEffect(() => {
     return () => {
       dispatch(clearError());
